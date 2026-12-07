@@ -1,0 +1,8 @@
+.venv/
+.venv_clean/
+.venv_py312/
+__pycache__/
+*.pyc
+.pytest_cache/
+.github/modernize/.runtime/
+presentation/.build/video_frames/

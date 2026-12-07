@@ -1,0 +1,271 @@
+TransactionID,TransactionDate,Description,Amount,Category,PaymentMethod,TransactionType,Notes,OriginalCategory,CategorisationMethod,Month,MonthStart
+2001,2026-04-25,Fresh vegetable market,698.04,Groceries,UPI,Expense,,Groceries,Provided,2026-04,2026-04-01
+2002,2026-04-01,Quick grocery delivery,1563.0,Groceries,UPI,Expense,,Groceries,Provided,2026-04,2026-04-01
+2003,2026-04-19,Evening cafe snack,877.05,Food,UPI,Expense,,Food,Provided,2026-04,2026-04-01
+2004,2026-04-09,Auto rickshaw fare,1173.19,Transport,UPI,Expense,,Transport,Provided,2026-04,2026-04-01
+2005,2026-04-24,Campus lunch,638.1,Food,UPI,Expense,,Food,Provided,2026-04,2026-04-01
+2006,2026-04-16,Birthday gift wrap,1526.54,Other,UPI,Expense,,Other,Provided,2026-04,2026-04-01
+2007,2026-04-09,Postpaid mobile bill,1647.77,Bills,UPI,Expense,,Bills,Provided,2026-04,2026-04-01
+2008,2026-04-04,Running footwear purchase,5260.85,Shopping,Debit Card,Expense,,Shopping,Provided,2026-04,2026-04-01
+2009,2026-04-29,Home electricity bill,2998.61,Bills,UPI,Expense,,Bills,Provided,2026-04,2026-04-01
+2010,2026-04-19,Auto rickshaw fare,853.39,Transport,UPI,Expense,,Transport,Provided,2026-04,2026-04-01
+2011,2026-04-02,Kitchen household items,3119.93,Shopping,Credit Card,Expense,,Shopping,Provided,2026-04,2026-04-01
+2012,2026-04-27,Auto rickshaw fare,1246.49,Transport,Debit Card,Expense,,,Description rule,2026-04,2026-04-01
+2013,2026-04-26,Quick grocery delivery,437.98,Groceries,Cash,Expense,,Groceries,Provided,2026-04,2026-04-01
+2014,2026-04-19,Routine dental visit,1195.84,Healthcare,UPI,Expense,,Healthcare,Provided,2026-04,2026-04-01
+2015,2026-04-27,Home electricity bill,565.53,Bills,UPI,Expense,,Bills,Provided,2026-04,2026-04-01
+2016,2026-04-18,Weekend movie tickets,2350.47,Entertainment,UPI,Expense,,Entertainment,Provided,2026-04,2026-04-01
+2017,2026-04-02,South Indian breakfast,217.58,Food,UPI,Expense,,Food,Provided,2026-04,2026-04-01
+2018,2026-04-09,General clinic check-up,1296.97,Healthcare,Credit Card,Expense,,Healthcare,Provided,2026-04,2026-04-01
+2019,2026-04-30,Indie game purchase,1433.67,Entertainment,Debit Card,Refund,Merchant refund credit,Entertainment,Provided,2026-04,2026-04-01
+2020,2026-04-08,Society welfare contribution,1424.7,Other,UPI,Expense,,Other,Provided,2026-04,2026-04-01
+2021,2026-04-10,Running footwear purchase,2618.6,Shopping,UPI,Expense,,Shopping,Provided,2026-04,2026-04-01
+2022,2026-04-03,Semester textbook order,2484.08,Education,UPI,Expense,,Education,Provided,2026-04,2026-04-01
+2023,2026-04-05,Metro smart card recharge,827.15,Transport,UPI,Expense,,Transport,Provided,2026-04,2026-04-01
+2024,2026-04-02,South Indian breakfast,125.47,Food,Debit Card,Expense,,Food,Provided,2026-04,2026-04-01
+2025,2026-04-04,Campus lunch,294.0,Food,Credit Card,Expense,,Food,Provided,2026-04,2026-04-01
+2026,2026-04-07,Milk and dairy groceries,538.17,Groceries,UPI,Expense,,Groceries,Provided,2026-04,2026-04-01
+2027,2026-04-24,Quick grocery delivery,817.76,Groceries,UPI,Expense,,Groceries,Provided,2026-04,2026-04-01
+2028,2026-04-15,Hill-station weekend trip,3627.17,Travel,UPI,Expense,,Travel,Provided,2026-04,2026-04-01
+2029,2026-04-23,University exam fee,2047.12,Education,UPI,Expense,,Education,Provided,2026-04,2026-04-01
+2030,2026-04-05,Family restaurant dinner,389.27,Food,UPI,Expense,,Food,Provided,2026-04,2026-04-01
+2031,2026-04-24,Semester textbook order,5717.57,Education,Cash,Expense,,Education,Provided,2026-04,2026-04-01
+2032,2026-04-22,Notebook stationery pack,230.92,Other,Debit Card,Expense,,Other,Provided,2026-04,2026-04-01
+2033,2026-04-22,Campus lunch,308.98,Food,UPI,Expense,,Food,Provided,2026-04,2026-04-01
+2034,2026-04-20,USB electronics hub,1143.9,Shopping,UPI,Expense,,Shopping,Provided,2026-04,2026-04-01
+2035,2026-04-20,Petrol fuel refill,397.25,Transport,Cash,Expense,,Transport,Provided,2026-04,2026-04-01
+2036,2026-04-09,Municipal water bill,2804.87,Bills,Credit Card,Expense,,Bills,Provided,2026-04,2026-04-01
+2037,2026-04-02,Metro smart card recharge,144.25,Transport,Cash,Expense,,Transport,Provided,2026-04,2026-04-01
+2038,2026-04-21,Seasonal apparel order,5246.53,Shopping,Cash,Expense,,Shopping,Provided,2026-04,2026-04-01
+2039,2026-04-25,Music streaming plan,524.2,Entertainment,UPI,Expense,,Entertainment,Provided,2026-04,2026-04-01
+2040,2026-04-10,Society welfare contribution,1702.31,Other,Credit Card,Expense,,Other,Provided,2026-04,2026-04-01
+2041,2026-04-15,Monthly city bus pass,561.3,Transport,Cash,Expense,,Transport,Provided,2026-04,2026-04-01
+2042,2026-04-25,Postpaid mobile bill,3172.21,Bills,Credit Card,Expense,,Bills,Provided,2026-04,2026-04-01
+2043,2026-04-06,Milk and dairy groceries,1224.86,Groceries,Cash,Expense,,Groceries,Provided,2026-04,2026-04-01
+2044,2026-04-15,Local tailoring alteration,403.28,Other,UPI,Expense,,Other,Provided,2026-04,2026-04-01
+2045,2026-04-08,Intercity express train ticket,7123.48,Travel,UPI,Expense,,Travel,Provided,2026-04,2026-04-01
+2046,2026-05-29,Kitchen household items,4729.8,Shopping,Cash,Expense,,Shopping,Provided,2026-05,2026-05-01
+2047,2026-05-14,South Indian breakfast,789.88,Food,UPI,Expense,,Food,Provided,2026-05,2026-05-01
+2048,2026-05-29,Milk and dairy groceries,1925.65,Groceries,UPI,Expense,,Groceries,Provided,2026-05,2026-05-01
+2049,2026-05-23,Monthly supermarket haul,920.27,Groceries,Credit Card,Expense,,Groceries,Provided,2026-05,2026-05-01
+2050,2026-05-18,Metro smart card recharge,565.83,Transport,UPI,Expense,,Transport,Provided,2026-05,2026-05-01
+2051,2026-05-20,Local tailoring alteration,527.05,Other,Credit Card,Expense,,,Description rule,2026-05,2026-05-01
+2052,2026-05-21,Quick grocery delivery,1081.83,Groceries,Credit Card,Expense,,Groceries,Provided,2026-05,2026-05-01
+2053,2026-05-03,Fiber internet bill,991.06,Bills,Debit Card,Expense,,Bills,Provided,2026-05,2026-05-01
+2054,2026-05-04,University exam fee,3094.79,Education,Credit Card,Expense,,Education,Provided,2026-05,2026-05-01
+2055,2026-05-24,Late evening cab ride,525.96,Transport,UPI,Expense,,Transport,Provided,2026-05,2026-05-01
+2056,2026-05-12,Auto rickshaw fare,500.56,Transport,UPI,Expense,,Transport,Provided,2026-05,2026-05-01
+2057,2026-05-31,Birthday gift wrap,446.78,Other,Cash,Expense,,Other,Provided,2026-05,2026-05-01
+2058,2026-05-03,Postpaid mobile bill,196.1,Bills,UPI,Refund,Merchant refund credit,Bills,Provided,2026-05,2026-05-01
+2059,2026-05-09,Lab study materials,3916.59,Education,Cash,Expense,,Education,Provided,2026-05,2026-05-01
+2060,2026-05-09,Seasonal apparel order,2356.72,Shopping,Debit Card,Expense,,Shopping,Provided,2026-05,2026-05-01
+2061,2026-05-12,Birthday gift wrap,201.23,Other,UPI,Expense,,Other,Provided,2026-05,2026-05-01
+2062,2026-05-12,Kitchen household items,2252.9,Shopping,UPI,Expense,,Shopping,Provided,2026-05,2026-05-01
+2063,2026-05-20,Postpaid mobile bill,2231.78,Bills,Debit Card,Expense,,Bills,Provided,2026-05,2026-05-01
+2064,2026-05-21,Metro smart card recharge,994.09,Transport,UPI,Expense,,Transport,Provided,2026-05,2026-05-01
+2065,2026-05-08,Milk and dairy groceries,1700.44,Groceries,UPI,Expense,,Groceries,Provided,2026-05,2026-05-01
+2066,2026-05-05,Coffee shop visit,541.35,Food,UPI,Expense,,Food,Provided,2026-05,2026-05-01
+2067,2026-05-04,Hill-station weekend trip,8144.11,Travel,Credit Card,Expense,,Travel,Provided,2026-05,2026-05-01
+2068,2026-05-04,Evening cafe snack,552.52,Food,UPI,Expense,,Food,Provided,2026-05,2026-05-01
+2069,2026-05-03,Weekend movie tickets,833.72,Entertainment,UPI,Expense,,Entertainment,Provided,2026-05,2026-05-01
+2070,2026-05-29,Postpaid mobile bill,1741.46,Bills,UPI,Expense,,Bills,Provided,2026-05,2026-05-01
+2071,2026-05-20,Society welfare contribution,1055.45,Other,Credit Card,Expense,,Other,Provided,2026-05,2026-05-01
+2072,2026-05-17,Fiber internet bill,2342.44,Bills,UPI,Expense,,Bills,Provided,2026-05,2026-05-01
+2073,2026-05-25,OTT streaming renewal,360.12,Entertainment,Cash,Expense,,Entertainment,Provided,2026-05,2026-05-01
+2074,2026-05-07,Monthly city bus pass,934.45,Transport,UPI,Expense,,Transport,Provided,2026-05,2026-05-01
+2075,2026-05-20,Kitchen household items,1179.4,Shopping,UPI,Expense,,Shopping,Provided,2026-05,2026-05-01
+2076,2026-05-15,Hill-station weekend trip,7457.25,Travel,Debit Card,Expense,,Travel,Provided,2026-05,2026-05-01
+2077,2026-05-09,Indie game purchase,1082.49,Entertainment,Debit Card,Expense,,Entertainment,Provided,2026-05,2026-05-01
+2078,2026-05-18,Miscellaneous local errand,1800.77,Other,UPI,Expense,,,Unmatched description defaulted to Other,2026-05,2026-05-01
+2079,2026-05-18,Local tailoring alteration,566.49,Other,Debit Card,Expense,,Other,Provided,2026-05,2026-05-01
+2080,2026-05-20,Fresh vegetable market,2140.69,Groceries,Credit Card,Expense,,Groceries,Provided,2026-05,2026-05-01
+2081,2026-05-10,Seasonal apparel order,4303.18,Shopping,UPI,Expense,,Shopping,Provided,2026-05,2026-05-01
+2082,2026-05-01,Evening cafe snack,473.06,Food,Debit Card,Expense,,Food,Provided,2026-05,2026-05-01
+2083,2026-05-03,Campus lunch,466.91,Food,Credit Card,Expense,,Food,Provided,2026-05,2026-05-01
+2084,2026-05-23,Auto rickshaw fare,1334.62,Transport,Debit Card,Expense,,Transport,Provided,2026-05,2026-05-01
+2085,2026-05-21,University exam fee,5256.16,Education,Debit Card,Expense,,Education,Provided,2026-05,2026-05-01
+2086,2026-05-04,Evening cafe snack,444.32,Food,Credit Card,Expense,,Food,Provided,2026-05,2026-05-01
+2087,2026-05-23,Family restaurant dinner,801.88,Food,Debit Card,Expense,,Food,Provided,2026-05,2026-05-01
+2088,2026-05-18,Petrol fuel refill,651.59,Transport,Debit Card,Expense,,Transport,Provided,2026-05,2026-05-01
+2089,2026-05-30,Routine dental visit,1423.25,Healthcare,Debit Card,Refund,Merchant refund credit,Healthcare,Provided,2026-05,2026-05-01
+2090,2026-05-07,Routine dental visit,1987.5,Healthcare,Debit Card,Expense,,Healthcare,Provided,2026-05,2026-05-01
+2091,2026-06-15,Fresh vegetable market,1952.64,Groceries,Debit Card,Expense,,Groceries,Provided,2026-06,2026-06-01
+2092,2026-06-04,Metro smart card recharge,520.95,Transport,UPI,Expense,,Transport,Provided,2026-06,2026-06-01
+2093,2026-06-14,Postpaid mobile bill,513.77,Bills,Debit Card,Expense,,Bills,Provided,2026-06,2026-06-01
+2094,2026-06-06,Seasonal apparel order,4655.4,Shopping,Credit Card,Expense,,,Description rule,2026-06,2026-06-01
+2095,2026-06-02,Home electricity bill,1643.92,Bills,UPI,Expense,,Bills,Provided,2026-06,2026-06-01
+2096,2026-06-17,Local tailoring alteration,1414.37,Other,UPI,Expense,,Other,Provided,2026-06,2026-06-01
+2097,2026-06-28,Auto rickshaw fare,1306.15,Transport,UPI,Expense,,Transport,Provided,2026-06,2026-06-01
+2098,2026-06-06,Indie game purchase,1195.97,Entertainment,Credit Card,Expense,,Entertainment,Provided,2026-06,2026-06-01
+2099,2026-06-14,OTT streaming renewal,875.19,Entertainment,UPI,Expense,,Entertainment,Provided,2026-06,2026-06-01
+2100,2026-06-04,Semester textbook order,2719.85,Education,UPI,Expense,,Education,Provided,2026-06,2026-06-01
+2101,2026-06-10,Quick grocery delivery,1511.21,Groceries,Debit Card,Expense,,Groceries,Provided,2026-06,2026-06-01
+2102,2026-06-08,Running footwear purchase,592.06,Shopping,Credit Card,Expense,,Shopping,Provided,2026-06,2026-06-01
+2103,2026-06-19,Society welfare contribution,1012.22,Other,UPI,Expense,,Other,Provided,2026-06,2026-06-01
+2104,2026-06-24,Coffee shop visit,378.66,Food,Credit Card,Expense,,Food,Provided,2026-06,2026-06-01
+2105,2026-06-19,Late evening cab ride,785.85,Transport,UPI,Expense,,Transport,Provided,2026-06,2026-06-01
+2106,2026-06-12,Online certification course,1250.66,Education,Debit Card,Expense,,Education,Provided,2026-06,2026-06-01
+2107,2026-06-20,First-aid health kit,2442.95,Healthcare,UPI,Expense,,Healthcare,Provided,2026-06,2026-06-01
+2108,2026-06-26,USB electronics hub,3647.22,Shopping,UPI,Expense,,Shopping,Provided,2026-06,2026-06-01
+2109,2026-06-06,Semester textbook order,1307.21,Education,UPI,Expense,,Education,Provided,2026-06,2026-06-01
+2110,2026-06-09,Monthly city bus pass,468.88,Transport,Debit Card,Expense,,Transport,Provided,2026-06,2026-06-01
+2111,2026-06-29,Family restaurant dinner,540.64,Food,UPI,Expense,,Food,Provided,2026-06,2026-06-01
+2112,2026-06-26,Milk and dairy groceries,1086.03,Groceries,UPI,Expense,,Groceries,Provided,2026-06,2026-06-01
+2113,2026-06-03,Milk and dairy groceries,890.24,Groceries,UPI,Expense,,Groceries,Provided,2026-06,2026-06-01
+2114,2026-06-15,Society welfare contribution,697.45,Other,Debit Card,Expense,,Other,Provided,2026-06,2026-06-01
+2115,2026-06-24,Weekend hotel stay,3092.03,Travel,Debit Card,Expense,,Travel,Provided,2026-06,2026-06-01
+2116,2026-06-01,Coffee shop visit,670.68,Food,Cash,Expense,,Food,Provided,2026-06,2026-06-01
+2117,2026-06-29,Auto rickshaw fare,837.92,Transport,Cash,Expense,,Transport,Provided,2026-06,2026-06-01
+2118,2026-06-12,Society welfare contribution,662.13,Other,UPI,Expense,,Other,Provided,2026-06,2026-06-01
+2119,2026-06-12,Running footwear purchase,520.03,Shopping,UPI,Expense,,Shopping,Provided,2026-06,2026-06-01
+2120,2026-06-11,Routine dental visit,429.79,Healthcare,UPI,Expense,,Healthcare,Provided,2026-06,2026-06-01
+2121,2026-06-15,Domestic flight booking,8353.14,Travel,UPI,Expense,,Travel,Provided,2026-06,2026-06-01
+2122,2026-06-09,Municipal water bill,618.02,Bills,UPI,Expense,,Bills,Provided,2026-06,2026-06-01
+2123,2026-06-28,Milk and dairy groceries,1315.32,Groceries,UPI,Expense,,Groceries,Provided,2026-06,2026-06-01
+2124,2026-06-16,Fiber internet bill,1032.75,Bills,Credit Card,Refund,Merchant refund credit,Bills,Provided,2026-06,2026-06-01
+2125,2026-06-08,Fresh vegetable market,2003.13,Groceries,UPI,Expense,,Groceries,Provided,2026-06,2026-06-01
+2126,2026-06-30,Metro smart card recharge,812.82,Transport,Debit Card,Expense,,Transport,Provided,2026-06,2026-06-01
+2127,2026-06-26,Society welfare contribution,393.03,Other,Debit Card,Expense,,Other,Provided,2026-06,2026-06-01
+2128,2026-06-14,Coffee shop visit,184.74,Food,UPI,Expense,,Food,Provided,2026-06,2026-06-01
+2129,2026-06-15,Evening cafe snack,700.98,Food,Debit Card,Expense,,Food,Provided,2026-06,2026-06-01
+2130,2026-06-14,Auto rickshaw fare,366.62,Transport,UPI,Expense,,Transport,Provided,2026-06,2026-06-01
+2131,2026-06-02,USB electronics hub,4947.1,Shopping,UPI,Expense,,Shopping,Provided,2026-06,2026-06-01
+2132,2026-06-24,Evening cafe snack,872.42,Food,UPI,Expense,,Food,Provided,2026-06,2026-06-01
+2133,2026-06-13,Home electricity bill,2189.86,Bills,Debit Card,Expense,,Bills,Provided,2026-06,2026-06-01
+2134,2026-06-15,South Indian breakfast,595.39,Food,UPI,Expense,,Food,Provided,2026-06,2026-06-01
+2135,2026-06-20,Weekend movie tickets,503.38,Entertainment,UPI,Expense,,Entertainment,Provided,2026-06,2026-06-01
+2136,2026-07-03,General clinic check-up,1477.46,Healthcare,UPI,Expense,,Healthcare,Provided,2026-07,2026-07-01
+2137,2026-07-09,Petrol fuel refill,198.38,Transport,Cash,Expense,,Transport,Provided,2026-07,2026-07-01
+2138,2026-07-24,Fresh vegetable market,1299.82,Groceries,UPI,Expense,,,Description rule,2026-07,2026-07-01
+2139,2026-07-11,Music streaming plan,1271.34,Entertainment,Debit Card,Expense,,Entertainment,Provided,2026-07,2026-07-01
+2140,2026-07-17,OTT streaming renewal,1084.85,Entertainment,UPI,Expense,,Entertainment,Provided,2026-07,2026-07-01
+2141,2026-07-07,Hill-station weekend trip,3634.8,Travel,Debit Card,Expense,,Travel,Provided,2026-07,2026-07-01
+2142,2026-07-20,Municipal water bill,890.89,Bills,Debit Card,Expense,,Bills,Provided,2026-07,2026-07-01
+2143,2026-07-03,Monthly supermarket haul,2084.85,Groceries,UPI,Expense,,Groceries,Provided,2026-07,2026-07-01
+2144,2026-07-16,USB electronics hub,2132.38,Shopping,Credit Card,Expense,,Shopping,Provided,2026-07,2026-07-01
+2145,2026-07-15,Postpaid mobile bill,2843.7,Bills,UPI,Expense,,Bills,Provided,2026-07,2026-07-01
+2146,2026-07-02,Milk and dairy groceries,2033.08,Groceries,Debit Card,Expense,,Groceries,Provided,2026-07,2026-07-01
+2147,2026-07-24,Family restaurant dinner,777.6,Food,UPI,Expense,,Food,Provided,2026-07,2026-07-01
+2148,2026-07-23,Municipal water bill,1369.88,Bills,Debit Card,Expense,,Bills,Provided,2026-07,2026-07-01
+2149,2026-07-28,Municipal water bill,1711.57,Bills,UPI,Expense,,Bills,Provided,2026-07,2026-07-01
+2150,2026-07-10,Online certification course,8053.89,Education,UPI,Expense,,Education,Provided,2026-07,2026-07-01
+2151,2026-07-21,USB electronics hub,1606.13,Shopping,Credit Card,Expense,,Shopping,Provided,2026-07,2026-07-01
+2152,2026-07-31,Metro smart card recharge,484.08,Transport,UPI,Expense,,Transport,Provided,2026-07,2026-07-01
+2153,2026-07-06,Quick grocery delivery,1152.85,Groceries,Debit Card,Expense,,Groceries,Provided,2026-07,2026-07-01
+2154,2026-07-27,Society welfare contribution,1026.45,Other,UPI,Expense,,Other,Provided,2026-07,2026-07-01
+2155,2026-07-23,Birthday gift wrap,1711.55,Other,Credit Card,Expense,,Other,Provided,2026-07,2026-07-01
+2156,2026-07-11,Family restaurant dinner,195.78,Food,Credit Card,Expense,,Food,Provided,2026-07,2026-07-01
+2157,2026-07-09,Metro smart card recharge,997.5,Transport,UPI,Expense,,Transport,Provided,2026-07,2026-07-01
+2158,2026-07-07,Monthly city bus pass,175.03,Transport,Credit Card,Expense,,Transport,Provided,2026-07,2026-07-01
+2159,2026-07-06,Late evening cab ride,260.96,Transport,Debit Card,Refund,Merchant refund credit,Transport,Provided,2026-07,2026-07-01
+2160,2026-07-01,Birthday gift wrap,1679.78,Other,Credit Card,Expense,,Other,Provided,2026-07,2026-07-01
+2161,2026-07-21,Family restaurant dinner,845.15,Food,Debit Card,Expense,,Food,Provided,2026-07,2026-07-01
+2162,2026-07-04,Hill-station weekend trip,10172.78,Travel,UPI,Expense,,Travel,Provided,2026-07,2026-07-01
+2163,2026-07-11,Fresh vegetable market,857.8,Groceries,Debit Card,Expense,,Groceries,Provided,2026-07,2026-07-01
+2164,2026-07-27,Running footwear purchase,5387.26,Shopping,Debit Card,Expense,,Shopping,Provided,2026-07,2026-07-01
+2165,2026-07-11,Family restaurant dinner,863.54,Food,Debit Card,Expense,,Food,Provided,2026-07,2026-07-01
+2166,2026-07-09,Notebook stationery pack,931.93,Other,Debit Card,Expense,,Other,Provided,2026-07,2026-07-01
+2167,2026-07-04,Metro smart card recharge,138.41,Transport,Credit Card,Expense,,Transport,Provided,2026-07,2026-07-01
+2168,2026-07-15,Running footwear purchase,2224.39,Shopping,UPI,Expense,,Shopping,Provided,2026-07,2026-07-01
+2169,2026-07-27,South Indian breakfast,523.69,Food,Debit Card,Expense,,Food,Provided,2026-07,2026-07-01
+2170,2026-07-05,Music streaming plan,532.46,Entertainment,UPI,Expense,,Entertainment,Provided,2026-07,2026-07-01
+2171,2026-07-22,Family restaurant dinner,590.98,Food,UPI,Expense,,Food,Provided,2026-07,2026-07-01
+2172,2026-07-19,Fiber internet bill,1019.78,Bills,Debit Card,Expense,,Bills,Provided,2026-07,2026-07-01
+2173,2026-07-29,University exam fee,2540.48,Education,UPI,Expense,,Education,Provided,2026-07,2026-07-01
+2174,2026-07-22,Petrol fuel refill,1224.54,Transport,Debit Card,Expense,,Transport,Provided,2026-07,2026-07-01
+2175,2026-07-04,General clinic check-up,541.75,Healthcare,Cash,Expense,,,Description rule,2026-07,2026-07-01
+2176,2026-07-08,Lab study materials,5455.93,Education,UPI,Expense,,Education,Provided,2026-07,2026-07-01
+2177,2026-07-24,Running footwear purchase,2711.34,Shopping,UPI,Expense,,Shopping,Provided,2026-07,2026-07-01
+2178,2026-07-27,Quick grocery delivery,2064.0,Groceries,UPI,Expense,,Groceries,Provided,2026-07,2026-07-01
+2179,2026-07-16,Family restaurant dinner,554.66,Food,Debit Card,Expense,,Food,Provided,2026-07,2026-07-01
+2180,2026-07-10,Birthday gift wrap,160.15,Other,Credit Card,Expense,,Other,Provided,2026-07,2026-07-01
+2181,2026-08-21,Monthly supermarket haul,2068.13,Groceries,UPI,Expense,,Groceries,Provided,2026-08,2026-08-01
+2182,2026-08-09,Postpaid mobile bill,1987.84,Bills,Cash,Expense,,Bills,Provided,2026-08,2026-08-01
+2183,2026-08-27,Running footwear purchase,749.72,Shopping,UPI,Expense,,Shopping,Provided,2026-08,2026-08-01
+2184,2026-08-21,Metro smart card recharge,733.73,Transport,UPI,Refund,Merchant refund credit,Transport,Provided,2026-08,2026-08-01
+2185,2026-08-17,South Indian breakfast,607.7,Food,Debit Card,Expense,,Food,Provided,2026-08,2026-08-01
+2186,2026-08-23,Campus lunch,158.44,Food,UPI,Expense,,Food,Provided,2026-08,2026-08-01
+2187,2026-08-27,South Indian breakfast,718.1,Food,UPI,Expense,,Food,Provided,2026-08,2026-08-01
+2188,2026-08-25,General clinic check-up,2566.21,Healthcare,Credit Card,Expense,,Healthcare,Provided,2026-08,2026-08-01
+2189,2026-08-03,Monthly city bus pass,497.27,Transport,UPI,Expense,,Transport,Provided,2026-08,2026-08-01
+2190,2026-08-27,Semester textbook order,2707.29,Education,Cash,Expense,,Education,Provided,2026-08,2026-08-01
+2191,2026-08-05,Kitchen household items,3124.07,Shopping,Credit Card,Expense,,Shopping,Provided,2026-08,2026-08-01
+2192,2026-08-01,Weekend movie tickets,1637.38,Entertainment,UPI,Expense,,Entertainment,Provided,2026-08,2026-08-01
+2193,2026-08-29,Fresh vegetable market,1098.57,Groceries,Credit Card,Expense,,Groceries,Provided,2026-08,2026-08-01
+2194,2026-08-30,Birthday gift wrap,148.88,Other,UPI,Expense,,Other,Provided,2026-08,2026-08-01
+2195,2026-08-31,Fiber internet bill,2599.33,Bills,UPI,Expense,,Bills,Provided,2026-08,2026-08-01
+2196,2026-08-28,Miscellaneous local errand,2807.42,Other,Credit Card,Expense,,,Unmatched description defaulted to Other,2026-08,2026-08-01
+2197,2026-08-23,Auto rickshaw fare,833.96,Transport,UPI,Expense,,Transport,Provided,2026-08,2026-08-01
+2198,2026-08-23,Kitchen household items,5129.81,Shopping,UPI,Expense,,Shopping,Provided,2026-08,2026-08-01
+2199,2026-08-02,Milk and dairy groceries,1293.18,Groceries,Cash,Expense,,Groceries,Provided,2026-08,2026-08-01
+2200,2026-08-11,Home electricity bill,3395.62,Bills,Credit Card,Expense,,Bills,Provided,2026-08,2026-08-01
+2201,2026-08-28,Quick grocery delivery,1737.89,Groceries,UPI,Expense,,Groceries,Provided,2026-08,2026-08-01
+2202,2026-08-10,Local tailoring alteration,254.49,Other,UPI,Expense,,Other,Provided,2026-08,2026-08-01
+2203,2026-08-03,Auto rickshaw fare,268.38,Transport,UPI,Expense,,Transport,Provided,2026-08,2026-08-01
+2204,2026-08-26,Routine dental visit,1754.57,Healthcare,Debit Card,Expense,,Healthcare,Provided,2026-08,2026-08-01
+2205,2026-08-25,Lab study materials,4048.24,Education,Debit Card,Expense,,Education,Provided,2026-08,2026-08-01
+2206,2026-08-22,Campus lunch,722.75,Food,UPI,Expense,,Food,Provided,2026-08,2026-08-01
+2207,2026-08-30,Auto rickshaw fare,295.42,Transport,UPI,Refund,Merchant refund credit,Transport,Provided,2026-08,2026-08-01
+2208,2026-08-26,Monthly supermarket haul,1206.94,Groceries,Credit Card,Expense,,Groceries,Provided,2026-08,2026-08-01
+2209,2026-08-23,Municipal water bill,1589.57,Bills,UPI,Expense,,Bills,Provided,2026-08,2026-08-01
+2210,2026-08-30,Local tailoring alteration,691.92,Other,UPI,Expense,,Other,Provided,2026-08,2026-08-01
+2211,2026-08-06,Weekend hotel stay,8242.94,Travel,UPI,Expense,,Travel,Provided,2026-08,2026-08-01
+2212,2026-08-11,Fresh vegetable market,2021.96,Groceries,UPI,Expense,,Groceries,Provided,2026-08,2026-08-01
+2213,2026-08-22,Semester textbook order,6258.88,Education,UPI,Expense,,Education,Provided,2026-08,2026-08-01
+2214,2026-08-22,Monthly city bus pass,786.59,Transport,Debit Card,Expense,,Transport,Provided,2026-08,2026-08-01
+2215,2026-08-25,OTT streaming renewal,1657.53,Entertainment,UPI,Expense,,Entertainment,Provided,2026-08,2026-08-01
+2216,2026-08-21,Family restaurant dinner,779.75,Food,Debit Card,Expense,,Food,Provided,2026-08,2026-08-01
+2217,2026-08-08,Birthday gift wrap,1218.75,Other,UPI,Expense,,Other,Provided,2026-08,2026-08-01
+2218,2026-08-09,Kitchen household items,1215.91,Shopping,UPI,Expense,,Shopping,Provided,2026-08,2026-08-01
+2219,2026-08-26,Home electricity bill,1385.35,Bills,Debit Card,Expense,,,Description rule,2026-08,2026-08-01
+2220,2026-08-20,Intercity express train ticket,9031.1,Travel,Debit Card,Expense,,Travel,Provided,2026-08,2026-08-01
+2221,2026-08-26,Family restaurant dinner,762.32,Food,Cash,Expense,,Food,Provided,2026-08,2026-08-01
+2222,2026-08-13,Weekend movie tickets,1520.24,Entertainment,Debit Card,Expense,,Entertainment,Provided,2026-08,2026-08-01
+2223,2026-08-22,Late evening cab ride,116.77,Transport,UPI,Expense,,Transport,Provided,2026-08,2026-08-01
+2224,2026-08-14,Birthday gift wrap,1806.41,Other,UPI,Expense,,Other,Provided,2026-08,2026-08-01
+2225,2026-08-10,South Indian breakfast,781.1,Food,Debit Card,Expense,,Food,Provided,2026-08,2026-08-01
+2226,2026-09-23,Monthly city bus pass,405.08,Transport,UPI,Expense,,Transport,Provided,2026-09,2026-09-01
+2227,2026-09-26,Society welfare contribution,1511.19,Other,Debit Card,Expense,,Other,Provided,2026-09,2026-09-01
+2228,2026-09-07,South Indian breakfast,842.98,Food,Debit Card,Expense,,Food,Provided,2026-09,2026-09-01
+2229,2026-09-15,Petrol fuel refill,1038.15,Transport,Debit Card,Expense,,Transport,Provided,2026-09,2026-09-01
+2230,2026-09-12,Petrol fuel refill,945.04,Transport,Credit Card,Expense,,Transport,Provided,2026-09,2026-09-01
+2231,2026-09-21,Running footwear purchase,2280.08,Shopping,UPI,Refund,Merchant refund credit,Shopping,Provided,2026-09,2026-09-01
+2232,2026-09-10,Campus lunch,476.38,Food,Debit Card,Expense,,Food,Provided,2026-09,2026-09-01
+2233,2026-09-26,Postpaid mobile bill,2133.4,Bills,UPI,Expense,,Bills,Provided,2026-09,2026-09-01
+2234,2026-09-30,Home electricity bill,1262.26,Bills,UPI,Expense,,Bills,Provided,2026-09,2026-09-01
+2235,2026-09-13,Weekend movie tickets,979.66,Entertainment,UPI,Expense,,Entertainment,Provided,2026-09,2026-09-01
+2236,2026-09-15,Fresh vegetable market,1599.27,Groceries,UPI,Expense,,Groceries,Provided,2026-09,2026-09-01
+2237,2026-09-16,Municipal water bill,2099.02,Bills,Cash,Expense,,Bills,Provided,2026-09,2026-09-01
+2238,2026-09-26,Metro smart card recharge,651.16,Transport,Credit Card,Expense,,Transport,Provided,2026-09,2026-09-01
+2239,2026-09-08,General clinic check-up,1520.03,Healthcare,UPI,Expense,,Healthcare,Provided,2026-09,2026-09-01
+2240,2026-09-16,South Indian breakfast,847.87,Food,UPI,Expense,,Food,Provided,2026-09,2026-09-01
+2241,2026-09-14,Running footwear purchase,5312.81,Shopping,UPI,Expense,,Shopping,Provided,2026-09,2026-09-01
+2242,2026-09-06,General clinic check-up,404.61,Healthcare,Debit Card,Expense,,Healthcare,Provided,2026-09,2026-09-01
+2243,2026-09-25,Quick grocery delivery,1421.93,Groceries,Debit Card,Expense,,Groceries,Provided,2026-09,2026-09-01
+2244,2026-09-15,Running footwear purchase,2295.62,Shopping,UPI,Expense,,Shopping,Provided,2026-09,2026-09-01
+2245,2026-09-12,Local tailoring alteration,1537.27,Other,Debit Card,Expense,,Other,Provided,2026-09,2026-09-01
+2246,2026-09-21,Metro smart card recharge,1082.32,Transport,Debit Card,Expense,,Transport,Provided,2026-09,2026-09-01
+2247,2026-09-04,Fresh vegetable market,1042.9,Groceries,Debit Card,Expense,,Groceries,Provided,2026-09,2026-09-01
+2248,2026-09-18,Municipal water bill,620.75,Bills,Debit Card,Refund,Merchant refund credit,Bills,Provided,2026-09,2026-09-01
+2249,2026-09-21,Music streaming plan,900.06,Entertainment,Debit Card,Expense,,Entertainment,Provided,2026-09,2026-09-01
+2250,2026-09-04,Society welfare contribution,1797.65,Other,UPI,Expense,,Other,Provided,2026-09,2026-09-01
+2251,2026-09-08,Family restaurant dinner,218.0,Food,Debit Card,Expense,,Food,Provided,2026-09,2026-09-01
+2252,2026-09-06,Metro smart card recharge,473.17,Transport,UPI,Expense,,Transport,Provided,2026-09,2026-09-01
+2253,2026-09-04,Coffee shop visit,738.02,Food,Debit Card,Expense,,Food,Provided,2026-09,2026-09-01
+2254,2026-09-03,Fresh vegetable market,1659.75,Groceries,UPI,Expense,,,Description rule,2026-09,2026-09-01
+2255,2026-09-25,Running footwear purchase,540.24,Shopping,UPI,Expense,,Shopping,Provided,2026-09,2026-09-01
+2256,2026-09-22,Weekend hotel stay,4654.02,Travel,Debit Card,Expense,,Travel,Provided,2026-09,2026-09-01
+2257,2026-09-01,Music streaming plan,659.72,Entertainment,UPI,Expense,,Entertainment,Provided,2026-09,2026-09-01
+2258,2026-09-04,Fresh vegetable market,976.79,Groceries,Credit Card,Expense,,Groceries,Provided,2026-09,2026-09-01
+2259,2026-09-03,Notebook stationery pack,1331.33,Other,Credit Card,Expense,,Other,Provided,2026-09,2026-09-01
+2260,2026-09-16,Evening cafe snack,219.6,Food,UPI,Expense,,Food,Provided,2026-09,2026-09-01
+2261,2026-09-14,Weekend hotel stay,2980.8,Travel,Debit Card,Expense,,Travel,Provided,2026-09,2026-09-01
+2262,2026-09-25,Monthly supermarket haul,1806.31,Groceries,UPI,Expense,,Groceries,Provided,2026-09,2026-09-01
+2263,2026-09-10,Late evening cab ride,938.98,Transport,UPI,Expense,,Transport,Provided,2026-09,2026-09-01
+2264,2026-09-23,University exam fee,5240.53,Education,Debit Card,Expense,,Education,Provided,2026-09,2026-09-01
+2265,2026-09-17,University exam fee,731.66,Education,Cash,Refund,Merchant refund credit,Education,Provided,2026-09,2026-09-01
+2266,2026-09-11,Local tailoring alteration,1774.27,Other,UPI,Expense,,Other,Provided,2026-09,2026-09-01
+2267,2026-09-18,University exam fee,4108.77,Education,UPI,Expense,,Education,Provided,2026-09,2026-09-01
+2268,2026-09-07,Municipal water bill,1859.01,Bills,UPI,Expense,,Bills,Provided,2026-09,2026-09-01
+2269,2026-09-20,Kitchen household items,4493.61,Shopping,Credit Card,Expense,,Shopping,Provided,2026-09,2026-09-01
+2270,2026-09-02,South Indian breakfast,783.48,Food,UPI,Expense,,Food,Provided,2026-09,2026-09-01

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExpensePulse — Personal Expense &amp; Budget Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Slicer Rail -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">₹</div>
+        <div>
+          <h1>ExpensePulse</h1>
+          <p>Smart Personal Finance</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Dashboard Pages">
+        <button class="nav-btn active" data-tab="overview">
+          <span class="nav-icon">📊</span> Financial Overview
+        </button>
+        <button class="nav-btn" data-tab="categories">
+          <span class="nav-icon">🏷️</span> Category Insights
+        </button>
+        <button class="nav-btn" data-tab="budgets">
+          <span class="nav-icon">🎯</span> Budget &amp; PL/SQL
+        </button>
+        <button class="nav-btn" data-tab="transactions">
+          <span class="nav-icon">🧾</span> Ledger &amp; Quality
+        </button>
+      </nav>
+
+      <div class="slicer-panel">
+        <div class="slicer-header">
+          <h2>Filter Your View</h2>
+          <button id="resetFiltersBtn" class="btn-ghost">Reset all</button>
+        </div>
+
+        <label class="slicer-field">
+          <span>📅 Time Period</span>
+          <select id="monthFilter">
+            <option value="ALL">All 6 Months (Apr–Sep 2026)</option>
+          </select>
+        </label>
+
+        <label class="slicer-field">
+          <span>🏷️ Spending Category</span>
+          <select id="categoryFilter">
+            <option value="ALL">All Categories</option>
+          </select>
+        </label>
+
+        <label class="slicer-field">
+          <span>💳 Payment Method</span>
+          <select id="paymentFilter">
+            <option value="ALL">All Payment Methods</option>
+          </select>
+        </label>
+
+        <label class="slicer-field">
+          <span>🔄 Transaction Type</span>
+          <select id="typeFilter">
+            <option value="ALL">Expenses &amp; Refunds</option>
+            <option value="Expense">Expenses Only</option>
+            <option value="Refund">Refunds Only</option>
+          </select>
+        </label>
+
+        <p class="slicer-note">
+          💡 Filtering by payment method or type updates spending totals while keeping monthly budgets fixed.
+        </p>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="themeToggleBtn" class="btn-theme">🌙 Switch to Dark Mode</button>
+        <div class="reconcile-pill" id="reconcilePill">✅ Data Reconciled</div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">Your Financial Overview</h2>
+          <p id="pageSubtitle" class="subtitle">A clear look at where your money goes · Net Spending = Gross − Refunds</p>
+        </div>
+        <div class="topbar-meta">
+          <span class="meta-chip" id="activeFilterSummary">Apr–Sep 2026 · All Data</span>
+          <span class="meta-chip accent" id="breachChip">0 Breaches</span>
+        </div>
+      </header>
+
+      <!-- Humanized Story Banner -->
+      <section class="story-banner" id="storyBanner">
+        <div class="story-left">
+          <div class="story-eyebrow" id="storyGreeting">✨ Spending Snapshot</div>
+          <p class="story-text" id="storyText">Loading your financial story...</p>
+        </div>
+        <div class="story-health" id="storyHealth">
+          <span class="health-label">Budget Health</span>
+          <strong class="health-status" id="healthStatus">—</strong>
+          <div class="health-bar-track">
+            <div class="health-bar-fill" id="healthBarFill" style="width: 0%"></div>
+          </div>
+          <span class="health-sub" id="healthSub">0% of budget used</span>
+        </div>
+      </section>
+
+      <!-- KPI Strip -->
+      <section class="kpi-grid" id="kpiStrip">
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Transactions</span>
+            <span class="kpi-icon indigo">🧾</span>
+          </div>
+          <strong class="kpi-value" id="kpiTransactions">0</strong>
+          <span class="kpi-sub" id="kpiTxSub">Expenses + Refunds</span>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Gross Spend</span>
+            <span class="kpi-icon blue">💸</span>
+          </div>
+          <strong class="kpi-value" id="kpiGross">₹0.00</strong>
+          <span class="kpi-sub">Total outflows</span>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Refunds Saved</span>
+            <span class="kpi-icon emerald">💚</span>
+          </div>
+          <strong class="kpi-value emerald" id="kpiRefunds">₹0.00</strong>
+          <span class="kpi-sub" id="kpiRefundCount">0 refunds credited</span>
+        </article>
+        <article class="kpi-card highlight">
+          <div class="kpi-top">
+            <span class="kpi-label">Net Spending</span>
+            <span class="kpi-icon violet">⚡</span>
+          </div>
+          <strong class="kpi-value" id="kpiNet">₹0.00</strong>
+          <span class="kpi-sub" id="kpiNetSub">Actual money spent</span>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Planned Budget</span>
+            <span class="kpi-icon amber">🎯</span>
+          </div>
+          <strong class="kpi-value" id="kpiBudget">₹0.00</strong>
+          <span class="kpi-sub">Target limit</span>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Budget Cushion</span>
+            <span class="kpi-icon rose">🛡️</span>
+          </div>
+          <strong class="kpi-value" id="kpiRemaining">₹0.00</strong>
+          <span class="kpi-sub" id="kpiUtilPct">0.0% utilised</span>
+        </article>
+      </section>
+
+      <!-- TAB 1: FINANCIAL OVERVIEW -->
+      <section class="tab-panel active" id="tab-overview">
+        <div class="charts-grid two-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>Monthly Spending vs. Budget</h3>
+                <p class="card-sub">Track how your net spending moves against your monthly target</p>
+              </div>
+              <span class="badge">Trend</span>
+            </div>
+            <div class="chart-box">
+              <canvas id="trendChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>Where Your Money Went</h3>
+                <p class="card-sub">Click any slice to focus on a single category</p>
+              </div>
+              <span class="badge">Interactive</span>
+            </div>
+            <div class="chart-box">
+              <canvas id="categoryDonutChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="charts-grid two-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>Month-by-Month Comparison</h3>
+                <p class="card-sub">Actual net spend side-by-side with planned budget</p>
+              </div>
+              <span class="badge">Comparison</span>
+            </div>
+            <div class="chart-box">
+              <canvas id="monthlyBarChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>How You Paid</h3>
+                <p class="card-sub">Net spending across UPI, cards, and cash</p>
+              </div>
+              <span class="badge">Channels</span>
+            </div>
+            <div class="chart-box">
+              <canvas id="paymentBarChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CATEGORY ANALYSIS -->
+      <section class="tab-panel" id="tab-categories">
+        <div class="charts-grid one-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>Top Spending Categories</h3>
+                <p class="card-sub">Ranked from highest to lowest net spend</p>
+              </div>
+              <span class="badge" id="topCategoryBadge">Top: —</span>
+            </div>
+            <div class="chart-box tall">
+              <canvas id="categoryRankChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Category Breakdown &amp; Budget Progress</h3>
+              <p class="card-sub">Click any row to inspect its individual transactions</p>
+            </div>
+            <span class="badge">Drill-down ready</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="categoryTable">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th class="num">Txns</th>
+                  <th class="num">Gross (₹)</th>
+                  <th class="num">Refunds (₹)</th>
+                  <th class="num">Net Spend (₹)</th>
+                  <th class="num">Share</th>
+                  <th class="num">Budget (₹)</th>
+                  <th>Utilisation</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: BUDGET MONITORING -->
+      <section class="tab-panel" id="tab-budgets">
+        <div class="charts-grid two-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>Actual vs. Budget by Category</h3>
+                <p class="card-sub">Red bars highlight categories that exceeded their plan</p>
+              </div>
+              <span class="badge">Alerts</span>
+            </div>
+            <div class="chart-box tall">
+              <canvas id="budgetCompareChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card plsql-card">
+            <div class="card-head">
+              <div>
+                <h3>PL/SQL Budget Check</h3>
+                <p class="card-sub">Interactive Oracle <code>CHECK_MONTHLY_BUDGET</code> simulator</p>
+              </div>
+              <span class="badge">PL/SQL</span>
+            </div>
+            <div class="plsql-controls">
+              <select id="plsqlMonth"></select>
+              <select id="plsqlCategory"></select>
+              <button id="runPlsqlBtn" class="btn-primary">Run Check</button>
+            </div>
+            <pre class="plsql-output" id="plsqlOutput">Pick a month &amp; category above, then click Run Check.</pre>
+
+            <div class="breach-summary">
+              <h4>Biggest Overspends in Selected View</h4>
+              <ul id="breachList" class="breach-list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Monthly Category Budget Ledger</h3>
+              <p class="card-sub">Every month-category pair checked against strict &gt; budget rule</p>
+            </div>
+            <span class="badge" id="budgetRowsBadge">0 rows</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="budgetMatrixTable">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th>Category</th>
+                  <th class="num">Txns</th>
+                  <th class="num">Net Spend (₹)</th>
+                  <th class="num">Budget (₹)</th>
+                  <th class="num">Remaining (₹)</th>
+                  <th>Utilisation</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: TRANSACTIONS & DATA QUALITY -->
+      <section class="tab-panel" id="tab-transactions">
+        <div class="quality-grid" id="qualityGrid"></div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Transaction Ledger</h3>
+              <p class="card-sub">Every cleaned record with transparent categorisation rule</p>
+            </div>
+            <div class="search-box">
+              <input type="search" id="txSearch" placeholder="Search merchant, ID, category..." />
+              <span class="badge" id="txCountBadge">0 rows</span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="txTable">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Date</th>
+                  <th>Description</th>
+                  <th>Category</th>
+                  <th>Rule Applied</th>
+                  <th>Payment</th>
+                  <th>Type</th>
+                  <th class="num">Amount (₹)</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

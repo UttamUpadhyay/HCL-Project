@@ -1,0 +1,39 @@
+{
+  "name": "Expense Tracker Indigo Emerald",
+  "dataColors": [
+    "#4F46E5",
+    "#10B981",
+    "#F59E0B",
+    "#EC4899",
+    "#06B6D4",
+    "#8B5CF6",
+    "#F97316",
+    "#EF4444",
+    "#14B8A6",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#4F46E5",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Segoe UI",
+            "fontSize": 12,
+            "color": "#0F172A"
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "color": "#FFFFFF",
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+CREATE OR REPLACE PROCEDURE CHECK_MONTHLY_BUDGET (
+    P_MONTH IN DATE,
+    P_CATEGORY_NAME IN VARCHAR2
+) AS
+    V_MONTH_START DATE;
+    V_CATEGORY_ID CATEGORIES.CATEGORY_ID%TYPE;
+    V_BUDGET MONTHLY_BUDGETS.BUDGET_AMOUNT%TYPE;
+    V_NET_SPENDING NUMBER(14, 2);
+BEGIN
+    IF P_MONTH IS NULL THEN
+        DBMS_OUTPUT.PUT_LINE('Invalid input: month is required.');
+        RETURN;
+    END IF;
+
+    IF P_CATEGORY_NAME IS NULL OR TRIM(P_CATEGORY_NAME) IS NULL THEN
+        DBMS_OUTPUT.PUT_LINE('Invalid input: category is required.');
+        RETURN;
+    END IF;
+
+    V_MONTH_START := TRUNC(P_MONTH, 'MM');
+
+    BEGIN
+        SELECT CATEGORY_ID
+        INTO V_CATEGORY_ID
+        FROM CATEGORIES
+        WHERE UPPER(CATEGORY_NAME) = UPPER(TRIM(P_CATEGORY_NAME));
+    EXCEPTION
+        WHEN NO_DATA_FOUND THEN
+            DBMS_OUTPUT.PUT_LINE('Unknown category: ' || TRIM(P_CATEGORY_NAME));
+            RETURN;
+    END;
+
+    BEGIN
+        SELECT BUDGET_AMOUNT
+        INTO V_BUDGET
+        FROM MONTHLY_BUDGETS
+        WHERE MONTH_START = V_MONTH_START
+          AND CATEGORY_ID = V_CATEGORY_ID;
+    EXCEPTION
+        WHEN NO_DATA_FOUND THEN
+            DBMS_OUTPUT.PUT_LINE(
+                'No budget found for ' || TO_CHAR(V_MONTH_START, 'YYYY-MM')
+                || ' / ' || TRIM(P_CATEGORY_NAME)
+            );
+            RETURN;
+    END;
+
+    SELECT NVL(
+        SUM(CASE WHEN TRANSACTION_TYPE = 'EXPENSE' THEN AMOUNT ELSE -AMOUNT END),
+        0
+    )
+    INTO V_NET_SPENDING
+    FROM EXPENSES
+    WHERE TRUNC(TRANSACTION_DATE, 'MM') = V_MONTH_START
+      AND CATEGORY_ID = V_CATEGORY_ID;
+
+    IF V_NET_SPENDING > V_BUDGET THEN
+        DBMS_OUTPUT.PUT_LINE(
+            'BREACHED: ' || TRIM(P_CATEGORY_NAME) || ' in '
+            || TO_CHAR(V_MONTH_START, 'YYYY-MM')
+            || ' spent ' || TO_CHAR(V_NET_SPENDING, 'FM999G999G990D00')
+            || ' against budget ' || TO_CHAR(V_BUDGET, 'FM999G999G990D00')
+        );
+    ELSE
+        DBMS_OUTPUT.PUT_LINE(
+            'WITHIN BUDGET: ' || TRIM(P_CATEGORY_NAME) || ' in '
+            || TO_CHAR(V_MONTH_START, 'YYYY-MM')
+            || ' spent ' || TO_CHAR(V_NET_SPENDING, 'FM999G999G990D00')
+            || ' against budget ' || TO_CHAR(V_BUDGET, 'FM999G999G990D00')
+        );
+    END IF;
+EXCEPTION
+    WHEN TOO_MANY_ROWS THEN
+        DBMS_OUTPUT.PUT_LINE('Data error: more than one budget exists for this month and category.');
+END;
+/

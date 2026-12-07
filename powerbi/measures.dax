@@ -1,0 +1,53 @@
+Total Transactions =
+DISTINCTCOUNT(Expenses[TransactionID])
+
+Gross Expenses =
+CALCULATE(
+    SUM(Expenses[Amount]),
+    Expenses[TransactionType] = "Expense"
+)
+
+Total Refunds =
+CALCULATE(
+    SUM(Expenses[Amount]),
+    Expenses[TransactionType] = "Refund"
+)
+
+Net Spending =
+COALESCE([Gross Expenses], 0) - COALESCE([Total Refunds], 0)
+
+Total Budget =
+SUM(Monthly_Budgets[BudgetAmount])
+
+Budget Remaining =
+[Total Budget] - [Net Spending]
+
+Budget Utilisation % =
+DIVIDE([Net Spending], [Total Budget])
+
+Budget Breach Count =
+SUMX(
+    SUMMARIZECOLUMNS(
+        'DimMonth'[MonthStart],
+        'DimCategory'[Category]
+    ),
+    VAR ActualAmount = [Net Spending]
+    VAR BudgetAmount = [Total Budget]
+    RETURN
+        IF(
+            NOT ISBLANK(BudgetAmount) && ActualAmount > BudgetAmount,
+            1,
+            0
+        )
+)
+
+Highest Spending Category =
+VAR CategoryTotals =
+    ADDCOLUMNS(
+        ALLSELECTED('DimCategory'[Category]),
+        "CategorySpend", [Net Spending]
+    )
+VAR TopCategory =
+    TOPN(1, CategoryTotals, [CategorySpend], DESC, 'DimCategory'[Category], ASC)
+RETURN
+    CONCATENATEX(TopCategory, 'DimCategory'[Category], ", ")

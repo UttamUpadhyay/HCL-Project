@@ -1,0 +1,18 @@
+{
+  "RowsRead": 270,
+  "RowsCleaned": 270,
+  "DuplicateTransactionIDs": 0,
+  "InvalidDateRows": 0,
+  "InvalidAmountRows": 0,
+  "NegativeOrZeroAmountRows": 0,
+  "InvalidTransactionTypeRows": 0,
+  "MissingRequiredFieldRows": 0,
+  "InvalidCategoryRows": 0,
+  "UncategorisedBeforeRules": 9,
+  "CategorisedByDescriptionRule": 7,
+  "DefaultedToOther": 2,
+  "RowsExcluded": 0,
+  "BoundaryDateRows": 12,
+  "RefundRows": 10,
+  "ExpenseRows": 260
+}
