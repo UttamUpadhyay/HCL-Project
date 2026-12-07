@@ -43,6 +43,9 @@ budget_cols, budgets = read_csv("data/raw/monthly_budgets.csv")
 monthly_cols, monthly = read_csv("data/processed/monthly_summary.csv")
 category_cols, categories = read_csv("data/processed/category_summary.csv")
 compare_cols, comparison = read_csv("data/processed/budget_comparison.csv")
+payment_cols, payments = read_csv("data/processed/payment_method_summary.csv")
+dim_cat_cols, dim_cats = read_csv("data/processed/dim_categories.csv")
+dim_month_cols, dim_months = read_csv("data/processed/dim_months.csv")
 quality = json.loads((ROOT / "reports/data_quality_report.json").read_text(encoding="utf-8"))
 test_report = (ROOT / "reports/test_results.md").read_text(encoding="utf-8")
 
@@ -150,7 +153,7 @@ def build_xlsx(path: Path) -> None:
         ("Raw Expenses", "TransactionDate", "Date", "Calendar date on which the transaction occurred."),
         ("Raw Expenses", "Description", "Text", "Short description used to interpret the transaction."),
         ("Raw Expenses", "Amount", "Decimal INR", "Positive magnitude; TransactionType controls its financial sign."),
-        ("Raw Expenses", "Category", "Text", "Expense category; six blanks are inferred from description rules."),
+        ("Raw Expenses", "Category", "Text", "Expense category; nine blanks are cleaned via description rules or defaulted to Other."),
         ("Raw Expenses", "PaymentMethod", "Text", "Recorded payment channel."),
         ("Raw Expenses", "TransactionType", "Text", "Expense adds to gross; Refund reduces net spending."),
         ("Raw Expenses", "Notes", "Text", "Optional transaction note."),
@@ -169,7 +172,7 @@ def build_xlsx(path: Path) -> None:
         ["Currency", "INR. Amount fields are positive magnitudes."],
         ["Sign convention", "Expense adds to spending; Refund is subtracted. Net = gross expenses - refunds."],
         ["Budget convention", "Breach only when category-month net spending is strictly greater than budget."],
-        ["Sheets", "Raw Expenses; Cleaned Expenses; Monthly Budgets; Monthly Summary; Category Summary; Budget Comparison; Data Dictionary."],
+        ["Sheets", "Raw Expenses; Cleaned Expenses; Monthly Budgets; Monthly Summary; Category Summary; Budget Comparison; Payment Summary; Dim Categories; Dim Months; Data Dictionary."],
         ["Oracle status", "SQL and PL/SQL scripts are included; execution needs an authenticated Oracle schema."],
     ]
     sheets.append(("Read Me", ["Item", "Details"], readme, [22, 98], False))
@@ -201,6 +204,9 @@ def build_xlsx(path: Path) -> None:
         ("Monthly Summary", monthly_cols, monthly),
         ("Category Summary", category_cols, categories),
         ("Budget Comparison", compare_cols, comparison),
+        ("Payment Summary", payment_cols, payments),
+        ("Dim Categories", dim_cat_cols, dim_cats),
+        ("Dim Months", dim_month_cols, dim_months),
     ]:
         sheets.append((name, cols, rows_for(cols, recs), width_list(cols), True))
     sheets.append(("Data Dictionary", ["Sheet", "Field", "Data Type", "Description"], [list(x) for x in dictionary], [24, 24, 20, 86], True))
